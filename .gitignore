@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+android-app/.gradle/
+android-app/**/build/
