@@ -15,4 +15,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "BIJOY_GLORY_PRO"
-include(":android-app")
+include(":app")
